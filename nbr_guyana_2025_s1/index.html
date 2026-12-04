@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_ff4b5655dd0bb2e90f6c57dbc1a13555 {
+                #map_3b75e5d140322c3613694fef684647eb {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -54,34 +54,35 @@
 <body>
     
     
-    <div style="position: fixed; bottom: 50px; left: 50px; width: 400px; z-index: 9999; 
-                background-color: rgba(255, 255, 255, 0.85); padding: 15px; border-radius: 8px; 
-                box-shadow: 0 2px 5px rgba(0,0,0,0.3); font-family: Arial, sans-serif;">
-        <div style="font-weight: bold; text-align: left; margin-bottom: 5px; color: black; font-size: 14px;">
+    <div style="position: fixed; bottom: 10px; left: 10px; width: 320px; max-width: calc(100% - 20px);
+                box-sizing: border-box; z-index: 9999; background-color: rgba(255, 255, 255, 0.90);
+                padding: 10px 12px; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+                font-family: Arial, sans-serif;">
+        <div style="font-weight: bold; text-align: left; margin-bottom: 4px; color: black; font-size: 13px;">
             NBR Index (Fire severity)
         </div>
-        <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
-            <span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">-0.5</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">-0.31</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">-0.13</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">0.06</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">0.24</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">0.43</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">0.61</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 11px;">0.8</span>
+        <div style="display: flex; justify-content: space-between; margin-bottom: 4px;">
+            <span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">-0.5</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">-0.31</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">-0.13</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">0.06</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">0.24</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">0.43</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">0.61</span><span style="flex: 1; font-weight: bold; text-align: center; color: black; font-size: 10px;">0.8</span>
         </div>
-        <div style="display: flex; margin-bottom: 15px;">
-            <div style="flex: 1; height: 15px; background-color: #000000;"></div><div style="flex: 1; height: 15px; background-color: #6a0013;"></div><div style="flex: 1; height: 15px; background-color: #c00000;"></div><div style="flex: 1; height: 15px; background-color: #ff5e00;"></div><div style="flex: 1; height: 15px; background-color: #ffc400;"></div><div style="flex: 1; height: 15px; background-color: #a4d15c;"></div><div style="flex: 1; height: 15px; background-color: #38814e;"></div><div style="flex: 1; height: 15px; background-color: #0f401b;"></div>
+        <div style="display: flex; margin-bottom: 10px;">
+            <div style="flex: 1; height: 14px; background-color: #000000;"></div><div style="flex: 1; height: 14px; background-color: #6a0013;"></div><div style="flex: 1; height: 14px; background-color: #c00000;"></div><div style="flex: 1; height: 14px; background-color: #ff5e00;"></div><div style="flex: 1; height: 14px; background-color: #ffc400;"></div><div style="flex: 1; height: 14px; background-color: #a4d15c;"></div><div style="flex: 1; height: 14px; background-color: #38814e;"></div><div style="flex: 1; height: 14px; background-color: #0f401b;"></div>
         </div>
-        <div style="font-size: 14px; color: black; font-weight: bold; text-align: center;">
+        <div style="font-size: 12px; color: black; font-weight: bold; text-align: center;">
             Guyana | 2025 | 1er semester (Jan - Jun)
         </div>
     </div>
     
     
-            <div class="folium-map" id="map_ff4b5655dd0bb2e90f6c57dbc1a13555" ></div>
+            <div class="folium-map" id="map_3b75e5d140322c3613694fef684647eb" ></div>
         
 </body>
 <script>
     
     
-            var map_ff4b5655dd0bb2e90f6c57dbc1a13555 = L.map(
-                "map_ff4b5655dd0bb2e90f6c57dbc1a13555",
+            var map_3b75e5d140322c3613694fef684647eb = L.map(
+                "map_3b75e5d140322c3613694fef684647eb",
                 {
-                    center: [4.782974139864346, -58.97349900698443],
+                    center: [4.792974156204588, -58.972138732938674],
                     crs: L.CRS.EPSG3857,
                     ...{
   "zoom": 6,
@@ -96,7 +97,7 @@
 
         
     
-            var tile_layer_95bd01dce6ff014c4e9dff7550f71225 = L.tileLayer(
+            var tile_layer_ec42d449b57f372ca5208c6d88355568 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -113,11 +114,11 @@
             );
         
     
-            tile_layer_95bd01dce6ff014c4e9dff7550f71225.addTo(map_ff4b5655dd0bb2e90f6c57dbc1a13555);
+            tile_layer_ec42d449b57f372ca5208c6d88355568.addTo(map_3b75e5d140322c3613694fef684647eb);
         
     
-            var tile_layer_50f57a1cb5dbb47f080575d20f99c2a5 = L.tileLayer(
-                "https://earthengine.googleapis.com/v1/projects/iica-cimag/maps/baca4828329372a5df3a927ecaa3b842-f3906e00843ec4d5448f2f0474489b19/tiles/{z}/{x}/{y}",
+            var tile_layer_cb09d34e660e3fe3b6ea9f3b49738eb7 = L.tileLayer(
+                "https://earthengine.googleapis.com/v1/projects/iica-cimag/maps/8e6c76e79eac6375c7cb2ab34fd288eb-945ecd71256a56cf4881737e0b3ec05a/tiles/{z}/{x}/{y}",
                 {
   "minZoom": 0,
   "maxZoom": 18,
@@ -133,10 +134,10 @@
             );
         
     
-            tile_layer_50f57a1cb5dbb47f080575d20f99c2a5.addTo(map_ff4b5655dd0bb2e90f6c57dbc1a13555);
+            tile_layer_cb09d34e660e3fe3b6ea9f3b49738eb7.addTo(map_3b75e5d140322c3613694fef684647eb);
         
     
-            var tile_layer_16ce6f335a66f1b33f71e3c96e37defa = L.tileLayer(
+            var tile_layer_96b71300d2141e81157307de93cc5697 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -153,7 +154,7 @@
             );
         
     
-            tile_layer_16ce6f335a66f1b33f71e3c96e37defa.addTo(map_ff4b5655dd0bb2e90f6c57dbc1a13555);
+            tile_layer_96b71300d2141e81157307de93cc5697.addTo(map_3b75e5d140322c3613694fef684647eb);
         
 </script>
 </html>
